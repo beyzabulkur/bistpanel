@@ -21,7 +21,7 @@ Kodlar, Borsa İstanbul üzerine yayımlanan *Quality Minus Junk* (Asness, Frazz
 ## Kurulum
 
 ```bash
-pip install "bistpanel[parquet] @ git+[https://github.com/onuryuksel17/bistpanel](https://github.com/onuryuksel17/bistpanel)"
+pip install "bistpanel[parquet] @ git+https://github.com/onuryuksel17/bistpanel"
 ```
 
 PDF/OCR modülü için ayrıca `poppler` (`pdftotext`, `pdftoppm`) ve Türkçe dil paketine sahip `tesseract` kurulu olmalıdır.
